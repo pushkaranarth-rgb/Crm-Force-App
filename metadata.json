@@ -1,0 +1,6 @@
+{
+  "name": "Syncro Sales force",
+  "description": "Sales CRM app for Sales Professionals to track inquiries, General Contractors (GC), Consultants, Sub-Contractors, PMC, update logs, status tracking, and push notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
